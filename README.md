@@ -15,6 +15,10 @@ Reddy R. S., Tedla J. S., Ahmad I., Kakaraparthi V. N., Dixit S., Gular K., Samu
 [doi:10.3389/fneur.2025.1601778](https://doi.org/10.3389/fneur.2025.1601778) ·
 [Europe PMC](https://europepmc.org/article/PMC/PMC12133549).
 
+## Important
+
+Findings discussed in this README file are presented for informational purposes only. Nothing shown or expressed is intended to be an accusation of misconduct against any party, nor should be used in place of an independent investigation by responsible authorities. We believe the material included here is accurate; however, this material has not been independently verified, audited, or tested. We cannot and do not guarantee that it is error-free. Everything here is based on publicly available information, which may be incomplete or in error. Additional information, such as raw data or clarification by the authors, could affect the information presented and any concerns expressed. So far as we know, none of the authors involved in the production of this material have any financial conflicts of interest with the research or researchers discussed.
+
 ## Dataset
 
 The only data file is the supplementary workbook `Table_1.xlsx` (one sheet, `Sheet1`, transcribed in `PMC12133549-tdcs-parkinsonism.csv` with the workbook's own column names). Rows 2-26 are labelled `tDCS`, rows 27-52 `non-tDCS`; the tDCS-frequency column is empty for the latter. The article only links it.
@@ -211,7 +215,3 @@ cd rngdetect_replay_kit && python replay.py
 ```
 
 **Funding stated** (Funding statement). "The author(s) declare that financial support was received for the research and/or publication of this article. King Salman Center for Disability Research, KSRG-2024-187."
-
-## Important
-
-Findings discussed in this README file are presented for informational purposes only. Nothing shown or expressed is intended to be an accusation of misconduct against any party, nor should be used in place of an independent investigation by responsible authorities. We believe the material included here is accurate; however, this material has not been independently verified, audited, or tested. We cannot and do not guarantee that it is error-free. Everything here is based on publicly available information, which may be incomplete or in error. Additional information, such as raw data or clarification by the authors, could affect the information presented and any concerns expressed. So far as we know, none of the authors involved in the production of this material have any financial conflicts of interest with the research or researchers discussed.
